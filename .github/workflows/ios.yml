@@ -64,7 +64,7 @@ jobs:
           "$HOME/.maestro/bin/maestro" --version
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
         env:
-          MAESTRO_VERSION: 2.11.0
+          MAESTRO_VERSION: 2.14.0
 
       - name: Run Maestro tests
         env:
